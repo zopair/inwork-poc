@@ -61,3 +61,7 @@ Before any demonstration, manually verify the Arabic RTL layout, client/technici
 Project authorship and attribution: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 This attribution does not relicense Leaflet, IBM Plex Sans Arabic, OpenStreetMap data, or any other third-party asset. Their original licenses and attribution obligations continue to apply.
+
+---
+
+**Ownership certificate:** [ZOP-2026-017](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-017) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
